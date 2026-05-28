@@ -1,0 +1,1 @@
+# AI-Based-Tool-for-Preliminary-Dermatological-Diagnosiss
